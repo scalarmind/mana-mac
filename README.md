@@ -15,7 +15,7 @@ It connects to Claude Code, Claude Desktop, Cursor, Codex and OpenCode. You need
 
 ## Download
 
-Open [Releases](https://github.com/mathieubrglt/mana-mac/releases), and take the `.dmg` file of the newest **Mana for Mac** beta.
+Open [Releases](https://github.com/scalarmind/mana-mac/releases), and take the `.dmg` file of the newest **Mana for Mac** beta.
 The release named "Not a download" is a file for the app itself.
 
 ### Check the file
@@ -86,10 +86,15 @@ Step 5 deletes the memories of this Mac. It also deletes the copies of settings 
 
 ## Report a fault
 
-[Open an issue](https://github.com/mathieubrglt/mana-mac/issues/new/choose). Everybody can read it, so do not paste a memory, a key or a settings file.
+[Open an issue](https://github.com/scalarmind/mana-mac/issues/new/choose). Everybody can read it, so do not paste a memory, a key or a settings file.
 For a security problem, follow [SECURITY.md](SECURITY.md). For all else, write to <contact@scalarmind.com>.
 
 ## Licence
 
-[LICENSE.md](LICENSE.md) says what you may do with the app. [NOTICE.md](NOTICE.md) names the parts that others made.
-The open part, Mana Memory, has its own licence, the Functional Source License 1.1 (FSL-1.1-ALv2).
+Mana for Mac, and Mana Memory in it, have the Functional Source License 1.1 (FSL-1.1-ALv2): [LICENSE.md](LICENSE.md).
+
+You may use the app for free, at home and at work, and copy it, change it and pass it on with its licence, but not in a commercial product or service that competes with ours.
+Two years after we publish a version, you may also use that version under the Apache License 2.0.
+
+The licence is about the app as you download it. It does not promise the source code of the app, and this repository has none.
+The parts that others made keep their own licences: [NOTICE.md](NOTICE.md) names them.
