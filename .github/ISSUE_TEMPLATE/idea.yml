@@ -1,0 +1,22 @@
+name: An idea or a wish
+description: Something that you want to do with Mana for Mac and cannot.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We read each one. We do not promise a date.
+        Everybody can read this page. Do not paste a memory, a note, a key, a password or a settings file.
+  - type: textarea
+    id: want
+    attributes:
+      label: What you want to do
+      description: What you cannot do today, and why it matters to you.
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How it could work
+    validations:
+      required: false
