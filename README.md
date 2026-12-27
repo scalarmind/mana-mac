@@ -1,0 +1,1 @@
+# Mana for Mac
