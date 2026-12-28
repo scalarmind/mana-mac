@@ -17,7 +17,12 @@
   Beta 0.1.0 · macOS 14 or later · Apple chip · <a href="#licence">Free, FSL-1.1-ALv2</a>
 </p>
 
-<!-- Picture: the memories. Files: .github/assets/memories-light.webp and memories-dark.webp -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/memories-dark.webp">
+    <img src=".github/assets/memories-light.webp" width="820" alt="The window of Mana for Mac. On the left the library, in the middle a list of memories, on the right the memory &quot;A wrong reading is marked, never deleted&quot; with its reason and two related memories.">
+  </picture>
+</p>
 
 ## What you can do with it
 
@@ -34,7 +39,12 @@ The search finds a memory by its words. Turn on **Find by meaning**, and it also
 Use the note taker you like. Choose the folder where your notes are, such as an Obsidian vault, or paste a note from any app.
 Under **Worth keeping** you see what was learned or decided. Tick a line and save it, and it is a memory that your agents can find. The other lines stay in your notes.
 
-<!-- Picture: Worth keeping, the meeting "Spring planting". Files: .github/assets/worth-keeping-light.webp and worth-keeping-dark.webp -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/worth-keeping-dark.webp">
+    <img src=".github/assets/worth-keeping-light.webp" width="820" alt="The meeting Spring planting. Under Worth keeping stand three lines. Two have a tick, and the button says Save 2 memories.">
+  </picture>
+</p>
 
 Claude Code looks for these lines when you ask it to. Without Claude Code, Mana shows the lines under headings such as Decisions.
 
@@ -102,7 +112,12 @@ An agent that runs on a website, such as claude.ai in a browser, cannot reach th
 **Connect** adds Mana to the settings of the agent. It can also add short rules, so that the agent searches and stores by itself.
 Mana keeps one copy of each file as it was. **Undo all** takes Mana out again.
 
-<!-- Picture: Settings > Agents. Files: .github/assets/agents-light.webp and agents-dark.webp -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/agents-dark.webp">
+    <img src=".github/assets/agents-light.webp" width="820" alt="Settings, Agents. Claude Code, Cursor and Codex are connected to the memories on this Mac, each with the time of its last memory.">
+  </picture>
+</p>
 
 **The Mana plugin** for Claude Code is for people who are signed in to an organization. **Settings > Agents** can install it, and shows the commands first. For the memories on your Mac you do not need it.
 
