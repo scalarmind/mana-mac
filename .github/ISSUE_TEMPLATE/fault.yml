@@ -27,10 +27,11 @@ body:
       label: Where
       options:
         - Download or first open
-        - Setup, or the connection of an agent
+        - An agent, the plugin or a way to work
         - Search or Library
         - A new memory
-        - A meeting or its notes
+        - Notes of a meeting, or Worth keeping
+        - A meeting that Mana writes down
         - Sign-in to an organization
         - Update
         - Export

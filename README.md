@@ -17,48 +17,44 @@
   Beta 0.1.0 · macOS 14 or later · Apple chip · <a href="#licence">Free, FSL-1.1-ALv2</a>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/memories-dark.webp">
-    <img src=".github/assets/memories-light.webp" width="820" alt="The window of Mana for Mac. On the left the library, in the middle a list of memories, on the right the memory Pump oil with its text and a related memory.">
-  </picture>
-</p>
+<!-- Picture: the memories. Files: .github/assets/memories-light.webp and memories-dark.webp -->
 
 ## What you can do with it
 
 ### Tell it once
 
 Say "Remember that …" to an agent, or click **+** and write it yourself. Your other connected agents can find it.
+
+An invented example: Nora and a few volunteers look after a river, and she builds a map of what they measure. On Monday she tells Claude Code that a wrong reading is marked, never deleted, because they once lost a storm that way. On Thursday Codex plans to delete the wrong rows. It looks in Mana first, and marks them.
+
 The search finds a memory by its words. Turn on **Find by meaning**, and it also finds what you ask in other words.
+
+### Keep what matters from a meeting
+
+Use the note taker you like. Choose the folder where your notes are, such as an Obsidian vault, or paste a note from any app.
+Under **Worth keeping** you see what was learned or decided. Tick a line and save it, and it is a memory that your agents can find. The other lines stay in your notes.
+
+<!-- Picture: Worth keeping, the meeting "Spring planting". Files: .github/assets/worth-keeping-light.webp and worth-keeping-dark.webp -->
+
+Claude Code looks for these lines when you ask it to. Without Claude Code, Mana shows the lines under headings such as Decisions.
+
+Mana can also write a meeting down itself, while people speak. It keeps no sound file. This needs macOS 26, and a meeting starts only after you confirm that everybody knows and agrees.
 
 ### Go on in the agent you like
 
 Open a memory in Claude, Claude Code, ChatGPT, Cursor or VS Code. Mana writes the text in the box, and you decide if you send it.
-**Export** writes your memories as Markdown files.
+
+**Ways to work**, in **Settings > Agents**, are four messages that are ready to use: keep a decision with its reason, look before a new task, keep the lesson of a fault, and see what you learned this week. Open one in your agent, or add it to Claude Code as a command, such as `/mana-decision`.
 
 ### Find your notes and your team's memories too
 
-Choose an Obsidian vault, and its notes show in the search of this window. Your agents do not see them there.
+Choose an Obsidian vault for the search, and its notes show in the search of this window. Your agents do not see them there.
 When your organization uses [Mana](https://mana.scalarmind.com), sign in and its memories stand in the same list.
-
-### Write down a meeting
-
-Mana writes the words while people speak, and shows what you already know about the subject. No sound file is kept.
-Afterwards your Mac or your agent writes the notes. You choose which lines become a memory.
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/meeting-dark.webp">
-    <img src=".github/assets/meeting-light.webp" width="820" alt="A meeting in French while it runs. The words of each side stand in the middle. On the right, Mana shows an earlier memory with another price.">
-  </picture>
-</p>
-
-This part needs macOS 26. Ask everybody first: a meeting starts only after you confirm that all know and agree.
 
 ## Quick start
 
 1. Download the `.dmg` file, drag **Mana for Mac** to **Applications**, and [open it the first time](#open-it-the-first-time).
-2. In **Setup**, click **Connect** beside an agent. The window shows the change first, and nothing changes before your click.
+2. Connect an agent in the first steps, or later with **Connect** in **Settings > Agents**. You see the change first, and nothing changes before your click.
 3. Start a new session of that agent. Say: *"Remember that our API uses snake_case field names."*
 4. Connect a second agent, and ask it how the API names its fields.
 
@@ -106,20 +102,25 @@ An agent that runs on a website, such as claude.ai in a browser, cannot reach th
 **Connect** adds Mana to the settings of the agent. It can also add short rules, so that the agent searches and stores by itself.
 Mana keeps one copy of each file as it was. **Undo all** takes Mana out again.
 
+<!-- Picture: Settings > Agents. Files: .github/assets/agents-light.webp and agents-dark.webp -->
+
+**The Mana plugin** for Claude Code is for people who are signed in to an organization. **Settings > Agents** can install it, and shows the commands first. For the memories on your Mac you do not need it.
+
 ## Privacy
 
 Your memories, your settings, the index of your Obsidian notes and the words of your meetings are in `~/Library/Application Support/Mana for Mac`. We cannot read them, and we make no backup of them.
-The app sends no usage counts, no crash reports and no identifier of your Mac.
+Your meeting notes stay where they are. Mana reads the ones in the folder that you choose, and copies none.
+
+Mana for Mac sends no usage counts, no crash reports and no identifier of your Mac. About once a day it asks GitHub if there is a new version. GitHub shows us how often that happens, so we know about how many Macs use Mana, but not which ones. You can switch it off in **Settings > Updates**.
 
 These connections leave your Mac:
 
-- **GitHub:** at most once a day to look for a new version, and when you download a version or the model that tells speakers apart. It gets your IP address, the time and the name of the file.
+- **GitHub:** to look for a new version, and when you download one, the model that tells speakers apart, or the plugin. It gets your IP address, the time and the name of the file.
 - **Hugging Face:** only when you download a model in **Settings**. It gets your IP address, the time and the names of the files.
 - **Apple:** only when you download a language for your meetings. It gets what macOS sends for such a download.
-- **The company of your agent:** when a connected agent reads a memory, and when you release the words of a meeting to it. It gets what the agent reads.
+- **The company of your agent:** when a connected agent reads a memory, and when you let it read the notes or the words of a meeting. It gets what the agent reads.
 - **Our server, mcp.mana.scalarmind.com:** only when you sign in to an organization, or when an agent of yours is connected to it already. It gets your sign-in, what you search there and the memories that you add there.
 
-You can switch off **Look for new versions**. Then the app asks GitHub nothing by itself.
 The app opens a link in your browser only after a click.
 
 ## What it cannot do yet
@@ -130,7 +131,7 @@ The app opens a link in your browser only after a click.
 - **No backup by itself.** Use **Export**, or your own backup of the Mac.
 - **No button that changes or deletes one memory.** Ask an agent to correct it or to take it back. Its text stays on the disk until you delete the folder of Mana.
 - **The window is in English only.** Memories and meetings can be in other languages.
-- **Meeting notes need your eye.** The model on your Mac gets names, numbers and who said what wrong at times. It needs 16 GB of memory and a download of about 5 GB.
+- **Notes that Mana writes need your eye.** The model on your Mac gets names, numbers and who said what wrong at times. It needs 16 GB of memory and a download of about 5 GB.
 
 ## Questions
 
@@ -161,7 +162,7 @@ When a new version cannot open your memories, the version of before comes back w
 Do it in this order, because Mana cannot undo its connections when the app is gone:
 
 1. To keep your memories as Markdown files, use **Export** in **Settings**.
-2. In **Setup**, click **Undo all**. If you are signed in, click **Sign out** in **Settings**.
+2. In **Settings > Agents**, click **Undo all**, and **Remove** beside the plugin and each way to work that you added. If you are signed in, click **Sign out** under **Organization**.
 3. Click the Mana icon in the menu bar, then **Quit**.
 4. Put **Mana for Mac** in the Trash.
 5. In the Finder, select **Go > Go to Folder** and enter `~/Library/Application Support`. Put the folder `Mana for Mac` in the Trash, then empty it.
