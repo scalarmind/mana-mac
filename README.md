@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/scalarmind/mana-mac/releases"><strong>Download the .dmg file</strong></a>, drag Mana for Mac to Applications, then <a href="#open-it-the-first-time">allow it one time</a>.
+  <a href="https://github.com/scalarmind/mana-mac/releases"><strong>Download the .dmg file</strong></a>, drag Mana to Applications, then <a href="#open-it-the-first-time">allow it one time</a>.
 </p>
 
 <p align="center">
@@ -63,7 +63,7 @@ When your organization uses [Mana](https://mana.scalarmind.com), sign in and its
 
 ## Quick start
 
-1. Download the `.dmg` file, drag **Mana for Mac** to **Applications**, and [open it the first time](#open-it-the-first-time).
+1. Download the `.dmg` file, drag **Mana** to **Applications**, and [open it the first time](#open-it-the-first-time).
 2. Connect an agent in the first steps, or later with **Connect** in **Settings > Agents**. You see the change first, and nothing changes before your click.
 3. Start a new session of that agent. Say: *"Remember that our API uses snake_case field names."*
 4. Connect a second agent, and ask it how the API names its fields.
@@ -75,7 +75,7 @@ You need no account for this.
 Apple has not checked this beta: it has no signature of an Apple developer account. So macOS stops it the first time.
 [Apple advises](https://support.apple.com/guide/mac-help/mh40616/mac) not to open an app that it has not checked. Go on only when you trust us and the file.
 
-1. Open **Mana for Mac** in Applications. macOS says that it could not verify the app. Click **Done**, not **Move to Trash**.
+1. Open **Mana** in Applications. macOS says that it could not verify the app. Click **Done**, not **Move to Trash**.
 2. Open **System Settings > Privacy & Security** and scroll down to **Security**.
 3. Click **Open Anyway**. The button is there for about an hour after step 1.
 4. Confirm, and enter your Mac password.
@@ -123,7 +123,7 @@ Mana keeps one copy of each file as it was. **Undo all** takes Mana out again.
 
 ## Privacy
 
-Your memories, your settings, the index of your Obsidian notes and the words of your meetings are in `~/Library/Application Support/Mana for Mac`. We cannot read them, and we make no backup of them.
+Your memories, your settings, the index of your Obsidian notes and the words of your meetings are in `~/Library/Application Support/Mana`. We cannot read them, and we make no backup of them.
 Your meeting notes stay where they are. Mana reads the ones in the folder that you choose, and copies none.
 
 Mana for Mac sends no usage counts, no crash reports and no identifier of your Mac. About once a day it asks GitHub if there is a new version. GitHub shows us how often that happens, so we know about how many Macs use Mana, but not which ones. You can switch it off in **Settings > Updates**.
@@ -179,8 +179,8 @@ Do it in this order, because Mana cannot undo its connections when the app is go
 1. To keep your memories as Markdown files, use **Export** in **Settings**.
 2. In **Settings > Agents**, click **Undo all**, and **Remove** beside the plugin and each way to work that you added. If you are signed in, click **Sign out** under **Organization**.
 3. Click the Mana icon in the menu bar, then **Quit**.
-4. Put **Mana for Mac** in the Trash.
-5. In the Finder, select **Go > Go to Folder** and enter `~/Library/Application Support`. Put the folder `Mana for Mac` in the Trash, then empty it.
+4. In Applications, put **Mana** in the Trash.
+5. In the Finder, select **Go > Go to Folder** and enter `~/Library/Application Support`. Put the folder `Mana` in the Trash, then empty it.
 
 Step 5 deletes the memories of this Mac. It also deletes the copies of settings files, which can hold passwords and keys. Backups, such as Time Machine, can still hold these files.
 

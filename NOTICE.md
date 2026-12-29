@@ -1,6 +1,6 @@
 # Parts that others made
 
-Mana for Mac holds these parts. The full text of each licence is in the app: in the Finder, right-click **Mana for Mac**, select **Show Package Contents**, then open `Contents/Resources`.
+Mana for Mac holds these parts. The full text of each licence is in the app: in the Finder, right-click **Mana**, select **Show Package Contents**, then open `Contents/Resources`.
 
 | Part | Licence | Where its text is |
 |---|---|---|
