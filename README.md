@@ -133,7 +133,7 @@ These connections leave your Mac:
 - **GitHub:** to look for a new version, and when you download one, the model that tells speakers apart, or the plugin. It gets your IP address, the time and the name of the file.
 - **Hugging Face:** only when you download a model in **Settings**. It gets your IP address, the time and the names of the files.
 - **Apple:** only when you download a language for your meetings. It gets what macOS sends for such a download.
-- **The company of your agent:** when a connected agent reads a memory, and when you let it read the notes or the words of a meeting. It gets what the agent reads.
+- **The company of your agent:** when a connected agent reads a memory, and when you let it read the notes or the words of a meeting, by a click or, if you switched that on, after each meeting. It gets what the agent reads.
 - **Our server, mcp.mana.scalarmind.com:** only when you sign in to an organization, or when an agent of yours is connected to it already. It gets your sign-in, what you search there and the memories that you add there.
 
 The app opens a link in your browser only after a click.
