@@ -1,0 +1,54 @@
+name: Something does not work
+description: A fault of Mana for Mac.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everybody can read this page. Do not paste a memory, a note, a key, a password or a settings file. In a picture of the window, cover your memories.
+        For a security problem, use **Report a security problem** in place of this page.
+  - type: input
+    id: version
+    attributes:
+      label: Version of Mana
+      description: "In Mana: Settings > Updates."
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: Version of macOS
+      description: "Apple menu > About This Mac."
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - Download or first open
+        - An agent, the plugin or a way to work
+        - Search or Library
+        - A new memory
+        - Notes of a meeting, or Worth keeping
+        - A meeting that Mana writes down
+        - Sign-in to an organization
+        - Update
+        - Export
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did, what you expected, and what happened
+      description: The words of a message help. Use an invented memory when the text matters.
+    validations:
+      required: true
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Before you send
+      options:
+        - label: There is no memory, key, password or settings file in this text or in its pictures.
+          required: true
