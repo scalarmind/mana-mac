@@ -156,7 +156,7 @@ Not here. This repository holds the downloads, the updates and this page. The me
 
 **How large is it?**
 
-About 340 MB on the disk. The models are not in it: the one for **Find by meaning** takes 87 MB more.
+About 210 MB on the disk, and 48 MB to download. The models are not in it: the one for **Find by meaning** takes 87 MB more.
 
 **How do updates work?**
 
