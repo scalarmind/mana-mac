@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  Beta 0.1.0 · macOS 14 or later · Apple chip · <a href="#licence">Free, FSL-1.1-ALv2</a>
+  Beta 0.1.1 · macOS 14 or later · Apple chip · <a href="#licence">Free, FSL-1.1-ALv2</a>
 </p>
 
 <p align="center">
@@ -165,9 +165,10 @@ Each update has our own signature. Mana refuses a file without it, a file that i
 When a new version cannot open your memories, the version of before comes back with them.
 
 <details>
-<summary>macOS asks for something after an update</summary>
+<summary>After an update</summary>
 
-- When you are signed in to your organization, macOS asks after each update if Mana may use its item in the Keychain. Enter your Mac password and click **Always Allow**.
+- When you were signed in to your organization, sign in again. Mana says so, and the memories on your Mac stay.
+- When you leave version 0.1.0, first let Mana send what waits in its menu. What was not sent to the organization is lost.
 - When macOS refuses the change, allow Mana in **System Settings > Privacy & Security > App Management**.
 
 </details>
